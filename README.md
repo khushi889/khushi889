@@ -3,8 +3,8 @@
 🚀 Full Stack Developer  
 
 - 💻 Specialized in building high-performance clones and real-world applications  
-- 📱 Expert in React, Node.js, MongoDB  
-- 🌱 Currently learning System Design & Cloud  
+- 📱 Expert in React, Node.js
+- 🌱 Currently learning System Design  
 
 🛠 Tech Stack
 
