@@ -1,5 +1,5 @@
 <!-- HEADER WAVE -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,100:764ba2&height=120&section=header&text=Your%20Name%20Here&fontSize=40&fontColor=fff&animation=twinkling&fontAlignY=35"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,100:764ba2&height=120&section=header&text=Khushi%20Sakalley&fontSize=40&fontColor=fff&animation=twinkling&fontAlignY=35"/>
 
 <!-- TYPING INTRO -->
 <div align="center">
@@ -71,7 +71,7 @@ I don't just build features; I build **complete products**. From delightful fron
 
 ## 🏆 GitHub Trophies
 <div align="center">
-  <img src="https://github-profile-trophy.deno.dev/?username=YOUR_GITHUB_USERNAME&theme=tokyonight&no-frame=false&no-bg=false&margin-w=4" />
+  <img src="https://github-profile-trophy.deno.dev/?username=khushi889&theme=tokyonight&no-frame=false&no-bg=false&margin-w=4" />
 </div>
 
 ---
@@ -79,20 +79,20 @@ I don't just build features; I build **complete products**. From delightful fron
 ## 📊 GitHub Activity
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=667eea&line=764ba2&point=58a6ff" alt="Contribution Graph" width="100%"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=khushi889&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=667eea&line=764ba2&point=58a6ff" alt="Contribution Graph" width="100%"/>
 </div>
 
 ## 💬 Contribution Streak
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true&background=0d1117&stroke=667eea&ring=764ba2&fire=667eea&currStreakNum=58a6ff" alt="GitHub Streak" width="100%"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=khushi889&theme=tokyonight&hide_border=true&background=0d1117&stroke=667eea&ring=764ba2&fire=667eea&currStreakNum=58a6ff" alt="GitHub Streak" width="100%"/>
 </div>
 
 ## 📈 GitHub Statistics
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="GitHub Stats" width="48%"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top Languages" width="48%"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=khushi889&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="GitHub Stats" width="48%"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=khushi889&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top Languages" width="48%"/>
 </div>
 
 ---
@@ -100,21 +100,21 @@ I don't just build features; I build **complete products**. From delightful fron
 ## 🤝 Let's Connect & Build
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN_PROFILE" target="_blank">
+  <a href="https://www.linkedin.com/in/khushi-sakalley-625534329/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   &nbsp;&nbsp;
-  <a href="mailto:your_email@gmail.com">
+  <a href="mailto:khushi.sakalley@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
   &nbsp;&nbsp;
-  <a href="https://github.com/YOUR_GITHUB_USERNAME" target="_blank">
+  <a href="https://github.com/khushi889" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=PROFILE+VIEWS&color=blueviolet&style=flat" />
+  <img src="https://komarev.com/ghpvc/?username=khushi889&label=PROFILE+VIEWS&color=blueviolet&style=flat" />
 </div>
 
 <div align="center">
