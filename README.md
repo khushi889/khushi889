@@ -14,11 +14,13 @@
 
 <img align="right" alt="Coding" width="350" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif">
 
-I'm a **Full Stack Developer** passionate about building **production-grade applications** that deliver real value. I specialize in crafting high-fidelity solutions using **React, Node.js, and MongoDB** - transforming ideas from concept to deployment with excellence.
+Hey there! I'm **Khushi Sakalley**, a passionate **Full Stack Developer** who believes in turning complex problems into elegant, user-friendly solutions. With a strong foundation in **React, Node.js, and MongoDB**, I craft web applications that don't just work—they inspire.
 
-My expertise includes creating **scalable architectures**, understanding **System Design principles**, and building **cloud-native solutions**. I believe in writing clean, maintainable code while keeping the end-user experience at the forefront of every decision.
+My journey in tech has taught me that great code is more than syntax and logic; it's about creating experiences that matter. I'm deeply interested in **System Design** and **cloud architectures**, constantly exploring how to build applications that scale effortlessly while maintaining quality and performance.
 
-I don't just build features; I build **complete products**. From delightful frontend interfaces to robust backend systems, I'm committed to turning ambitious visions into reality.
+I thrive on challenges that push me to learn and grow. Whether it's debugging a tricky backend issue or perfecting a UI interaction, I approach every task with curiosity and dedication. My goal? To build products that users love and developers respect. Every line of code is an opportunity to make something better—cleaner, faster, smarter.
+
+When I'm not coding, I'm learning something new, contributing to communities, or brainstorming the next big project idea. Let's connect and create something amazing together! 💫
 
 <br>
 
@@ -100,11 +102,11 @@ I don't just build features; I build **complete products**. From delightful fron
 ## 🤝 Let's Connect & Build
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/khushi-sakalley-625534329/" target="_blank">
+  <a href="https://www.linkedin.com/in/khushisakalley/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   &nbsp;&nbsp;
-  <a href="mailto:khushi.sakalley@gmail.com">
+  <a href="mailto:khushisakalley08@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
   &nbsp;&nbsp;
@@ -119,8 +121,8 @@ I don't just build features; I build **complete products**. From delightful fron
 
 <div align="center">
 
-**Building scalable, user-centric applications one line at a time.**  
-**Got an ambitious project? Let's turn it into a high-performing reality! 🚀**
+**Turning Ideas Into Code, Code Into Impact** ✨  
+**Your next breakthrough project is just a message away—Let's build something extraordinary together! 🚀**
 
 </div>
 
@@ -131,6 +133,6 @@ I don't just build features; I build **complete products**. From delightful fron
 
 <div align="center">
 
-### Keep Building, Keep Growing! 🚀
+### 🌟 Code Today, Inspire Tomorrow! 🌟
 
 </div>
